@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TP3 Hiba</string>
+    <string name="phone_number">5556</string>
+    <string name="emergency_message">Emergency assistance required.</string>
+</resources>

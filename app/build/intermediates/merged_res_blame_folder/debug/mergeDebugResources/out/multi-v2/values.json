@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "isimm.ing1.tp3hiba.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "/home/hiba/AndroidProjects/TP3Hiba/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2,4,3",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,147,101",
+                        "endColumns": "45,76,45",
+                        "endOffsets": "96,219,142"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,101,178",
+                        "endColumns": "45,76,45",
+                        "endOffsets": "96,173,219"
+                    }
+                },
+                {
+                    "source": "/home/hiba/AndroidProjects/TP3Hiba/app/src/main/res/values/styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "268"
+                    },
+                    "to": {
+                        "startLines": "5",
+                        "startColumns": "4",
+                        "startOffsets": "224",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "475"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirmation du SMS"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
+
+    <EditText
+        android:id="@+id/editConfirmPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Numéro de téléphone"
+        android:inputType="phone"/>
+
+    <EditText
+        android:id="@+id/editConfirmMessage"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:hint="Message"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnSendSms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Envoyer"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnCancelSms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Annuler"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

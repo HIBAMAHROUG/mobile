@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+id appel_normal
+id appel_urgence
+id btnCall
+id btnCamera
+id btnCancelSms
+id btnConfirmSms
+id btnSendSms
+id editConfirmMessage
+id editConfirmPhone
+id editPhone
+id editSmsMessage
+id editSmsPhone
+id imageCamera
+id menu_appels
+id menu_camera
+id menu_quitter
+id menu_sms
+id sms_normal
+id sms_urgence
+layout activity_call
+layout activity_camera
+layout activity_confirm_sms
+layout activity_main
+layout activity_write_sms
+menu menu_main
+string app_name
+string emergency_message
+string phone_number
+style AppTheme

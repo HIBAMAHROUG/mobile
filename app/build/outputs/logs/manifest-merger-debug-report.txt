@@ -1,0 +1,89 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:1:1-45:12
+	package
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.CALL_PHONE
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:3:5-68
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:3:22-66
+uses-permission#android.permission.SEND_SMS
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:4:5-66
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:4:22-64
+uses-feature#android.hardware.telephony
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:6:5-8:35
+	android:required
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:8:9-33
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:7:9-50
+application
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:10:5-43:19
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:10:5-43:19
+	android:extractNativeLibs
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:12:9-41
+	android:allowBackup
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:13:9-40
+activity#isimm.ing1.tp3hiba.CameraActivity
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:16:9-18:39
+	android:exported
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:18:13-37
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:17:13-43
+activity#isimm.ing1.tp3hiba.ConfirmSMS
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:20:9-22:39
+	android:exported
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:22:13-37
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:21:13-39
+activity#isimm.ing1.tp3hiba.WriteSMS
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:24:9-26:39
+	android:exported
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:26:13-37
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:25:13-37
+activity#isimm.ing1.tp3hiba.CallActivity
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:28:9-30:39
+	android:exported
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:29:13-41
+activity#isimm.ing1.tp3hiba.MainActivity
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:32:9-41:20
+	android:exported
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:34:13-36
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:33:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:36:13-39:29
+action#android.intent.action.MAIN
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:37:17-68
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:37:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml:38:27-74
+uses-sdk
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/hiba/AndroidProjects/TP3Hiba/app/src/main/AndroidManifest.xml

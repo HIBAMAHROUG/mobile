@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_appels"
+        android:title="Appels">
+
+        <menu>
+
+            <item
+                android:id="@+id/appel_normal"
+                android:title="Appel Normal"/>
+
+            <item
+                android:id="@+id/appel_urgence"
+                android:title="Appel d'Urgence"/>
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/menu_sms"
+        android:title="SMS">
+
+        <menu>
+
+            <item
+                android:id="@+id/sms_normal"
+                android:title="SMS Normal"/>
+
+            <item
+                android:id="@+id/sms_urgence"
+                android:title="SMS d'Urgence"/>
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/menu_camera"
+        android:title="Caméra"/>
+
+    <item
+        android:id="@+id/menu_quitter"
+        android:title="Quitter"/>
+
+</menu>
